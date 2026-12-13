@@ -7,7 +7,8 @@
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "postinstall": "patch-package"
   },
   "dependencies": {
     "@react-navigation/native": "^7.1.8",
@@ -24,6 +25,10 @@
   },
   "devDependencies": {
     "@types/react": "~19.0.10",
+    "patch-package": "8.0.1",
     "typescript": "~5.8.3"
+  },
+  "overrides": {
+    "tar": "^8.0.0"
   }
 }
